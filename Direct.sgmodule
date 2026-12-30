@@ -1,7 +1,9 @@
 #!name=投资与券商直连
-#!desc=个人直连规则（长桥、盈立、ARK、Seeking Alpha、Value Investors Club）及长桥补充规则
+#!desc=盈立香港走代理，新加坡直连；其余按个人直连规则及长桥补充规则分流
 #!system=ios
 
 [Rule]
+DOMAIN-SUFFIX,usmart.hk,PROXY
+DOMAIN,hk.usmartglobal.com,PROXY
 RULE-SET,https://raw.githubusercontent.com/Strider01/rules/main/Direct.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/ppanphper/longbridge-ruleset/main/rule/Shadowrocket/Longbridge/Longbridge.list,DIRECT
