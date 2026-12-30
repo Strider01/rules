@@ -1,6 +1,13 @@
 # Investment research
 DOMAIN-SUFFIX,valueinvestorsclub.com
 DOMAIN-SUFFIX,seekingalpha.com
+# Seeking Alpha - HUMAN Security
+DOMAIN,js.px-cloud.net
+DOMAIN,ift.px-cloud.net
+DOMAIN,collector-pxxgcxm9by.cl6.px-cloud.net
+DOMAIN,collector-pxxgcxm9by.px-cloud.net
+# Seeking Alpha - Sailthru
+DOMAIN,ak.sail-horizon.com
 # ARK Invest and ARK Funds
 DOMAIN,assets.arkinvest.com
 DOMAIN,ark-ventures.com
