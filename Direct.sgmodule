@@ -1,0 +1,7 @@
+#!name=投资与券商直连
+#!desc=个人直连规则（长桥、盈立、ARK、Seeking Alpha、Value Investors Club）及长桥补充规则
+#!system=ios
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/Strider01/rules/main/Direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/ppanphper/longbridge-ruleset/main/rule/Shadowrocket/Longbridge/Longbridge.list,DIRECT
