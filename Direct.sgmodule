@@ -1,9 +1,14 @@
 #!name=投资与券商直连
-#!desc=盈立香港走代理，新加坡直连；其余按个人直连规则及长桥补充规则分流
+#!desc=Seeking Alpha 主站、行情接口和验证服务走代理，静态资源直连。盈立香港走代理，新加坡直连。
 #!system=ios
 
 [Rule]
 DOMAIN-SUFFIX,usmart.hk,PROXY
 DOMAIN,hk.usmartglobal.com,PROXY
+DOMAIN,seekingalpha.com,PROXY
+DOMAIN,finance-api.seekingalpha.com,PROXY
+DOMAIN,ift.px-cloud.net,PROXY
+DOMAIN,collector-pxxgcxm9by.cl6.px-cloud.net,PROXY
+DOMAIN,collector-pxxgcxm9by.px-cloud.net,PROXY
 RULE-SET,https://raw.githubusercontent.com/Strider01/rules/main/Direct.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/ppanphper/longbridge-ruleset/main/rule/Shadowrocket/Longbridge/Longbridge.list,DIRECT
