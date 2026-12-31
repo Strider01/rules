@@ -30,6 +30,9 @@ DOMAIN-SUFFIX,lbkrs.cn
 # uSMART
 DOMAIN-SUFFIX,usmart.sg
 DOMAIN-SUFFIX,usmartsg.com
-DOMAIN-SUFFIX,usmartglobal.com
+DOMAIN,usmartglobal.com
+DOMAIN-SUFFIX,sg.usmartglobal.com
+DOMAIN,api.usmartglobal.com
+DOMAIN,www.usmartglobal.com
 DOMAIN-SUFFIX,usmartyy.hk
 DOMAIN-SUFFIX,yxzq.com
